@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спряжение глаголов | Тест 4 класс</title>
+    <style>
+        body {
+            background: #f0f7fb;
+            font-family: 'Segoe UI', 'Comic Neue', 'Arial', sans-serif;
+            padding: 20px;
+            margin: 0;
+        }
+        .test-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 56px;
+            padding: 20px 30px 35px;
+            box-shadow: 0 20px 30px rgba(0, 0, 0, 0.08);
+            border: 1px solid #b9d8c1;
+        }
+        h1 {
+            background: #1e5a2e;
+            color: white;
+            display: inline-block;
+            padding: 8px 28px;
+            border-radius: 50px;
+            font-size: 1.7rem;
+            margin: 0 0 15px 0;
+        }
+        .sub {
+            background: #e0f0e3;
+            padding: 5px 18px;
+            border-radius: 32px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .instruction {
+            background: #fff8e7;
+            padding: 10px 18px;
+            border-radius: 32px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 12px 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #f4f9f0;
+            font-size: 1.1rem;
+        }
+        .verb-cell {
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        input {
+            padding: 8px 12px;
+            font-size: 1rem;
+            width: 100px;
+            text-align: center;
+            border-radius: 40px;
+            border: 2px solid #c8e6c9;
+            font-family: monospace;
+            font-weight: bold;
+        }
+        input:focus {
+            outline: none;
+            border-color: #2e7d32;
+        }
+        button {
+            background: #2e7d32;
+            color: white;
+            border: none;
+            font-size: 1.2rem;
+            padding: 10px 20px;
+            border-radius: 48px;
+            font-weight: bold;
+            margin-top: 25px;
+            cursor: pointer;
+            width: 100%;
+            transition: 0.1s;
+        }
+        button:hover {
+            background: #1b5e20;
+            transform: scale(0.98);
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 40px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+        .green {
+            background: #c8e6c9;
+            color: #1e5a1e;
+        }
+        .red {
+            background: #ffcdd2;
+            color: #b71c1c;
+        }
+        .hint {
+            font-size: 0.85rem;
+            color: #5d6b5a;
+            margin-top: 15px;
+            text-align: center;
+        }
+        @media (max-width: 550px) {
+            .test-box {
+                padding: 15px;
+            }
+            th, td {
+                padding: 8px 4px;
+            }
+            .verb-cell {
+                font-size: 1rem;
+            }
+            input {
+                width: 70px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="test-box">
+    <div style="text-align: center;">
+        <h1>📐 Спряжение глаголов</h1>
+        <div class="sub">4 класс · тест</div>
+        <div class="instruction">
+            ✏️ Введи ответ для каждого глагола:<br>
+            <strong>1</strong> — I спряжение &nbsp;&nbsp;|&nbsp;&nbsp;
+            <strong>2</strong> — II спряжение &nbsp;&nbsp;|&nbsp;&nbsp;
+            <strong>р</strong> — разноспрягаемый
+        </div>
+    </div>
+
+    <table id="verbsTable">
+        <thead>
+            <tr><th>Глагол (начальная форма)</th><th>Твой ответ (1 / 2 / р)</th></tr>
+        </thead>
+        <tbody>
+            <tr><td class="verb-cell">дышать</td><td><input type="text" id="verb1" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">бежать</td><td><input type="text" id="verb2" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">читать</td><td><input type="text" id="verb3" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">любить</td><td><input type="text" id="verb4" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">гнать</td><td><input type="text" id="verb5" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">смотреть</td><td><input type="text" id="verb6" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">писать</td><td><input type="text" id="verb7" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">хотеть</td><td><input type="text" id="verb8" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">держать</td><td><input type="text" id="verb9" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+            <tr><td class="verb-cell">брить</td><td><input type="text" id="verb10" placeholder="1,2 или р" maxlength="1" style="text-transform: lowercase;"></td></tr>
+        </tbody>
+    </table>
+
+    <button id="checkBtn">🔍 Проверить ответы</button>
+    <div id="resultArea" class="result"></div>
+    <div class="hint">💡 Подсказка: глаголы-исключения: смотреть, видеть, ненавидеть, гнать, дышать, держать, обидеть, слышать, вертеть, зависеть, терпеть — это II спряжение (2).<br>
+    Брить, стелить — I спряжение (1). Бежать, хотеть — разноспрягаемые (р).</div>
+</div>
+
+<script>
+    const correct = {
+        verb1: '2',   // дышать (искл, II спр)
+        verb2: 'р',   // бежать (разноспрягаемый)
+        verb3: '1',   // читать (I спр)
+        verb4: '2',   // любить (II спр)
+        verb5: '2',   // гнать (искл, II спр)
+        verb6: '2',   // смотреть (искл, II спр)
+        verb7: '1',   // писать (I спр, окончание -ут в 3 л. мн.ч)
+        verb8: 'р',   // хотеть (разноспрягаемый)
+        verb9: '2',   // держать (искл, II спр)
+        verb10: '1'   // брить (искл, но I спр)
+    };
+
+    document.getElementById('checkBtn').addEventListener('click', () => {
+        let total = 10;
+        let correctCount = 0;
+        let results = [];
+
+        for (let i = 1; i <= total; i++) {
+            const inputField = document.getElementById(`verb${i}`);
+            let userAnswer = inputField.value.trim().toLowerCase();
+            const correctAnswer = correct[`verb${i}`];
+            const row = inputField.closest('tr');
+
+            // визуальная подсветка строки
+            if (userAnswer === correctAnswer) {
+                correctCount++;
+                row.style.backgroundColor = "#e8f5e9";
+                row.style.transition = "0.1s";
+            } else {
+                row.style.backgroundColor = "#ffebee";
+            }
+            // дополнительно сохраним для детального отчёта (необязательно)
+        }
+
+        const resultDiv = document.getElementById('resultArea');
+        if (correctCount === total) {
+            resultDiv.innerHTML = "🎉 Молодец! Ты великолепно знаешь спряжения! 🎉";
+            resultDiv.className = "result green";
+        } else {
+            resultDiv.innerHTML = `📝 Правильных ответов: ${correctCount} из ${total}. Неправильные ответы отмечены розовым. Посмотри подсказку и попробуй ещё! 🌟`;
+            resultDiv.className = "result red";
+        }
+    });
+</script>
+</body>
+</html>
